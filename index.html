@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HINTERAIR</title>
+<meta name="description" content="HINTERAIR. Air from far places, kept as four perfumes for four hours of the day.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="HINTERAIR"><meta property="og:title" content="HINTERAIR"><meta property="og:description" content="Air from far places, kept as four perfumes for four hours of the day."><meta property="og:url" content="https://jhjtgd12.github.io/hinterair/">
+<meta property="og:image" content="https://jhjtgd12.github.io/hinterair/assets/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css"><script src="lang.js"></script>
+</head>
+<body>
+<div id="load" role="status"><b>HINTERAIR</b><i><span id="bar"></span></i></div>
+<header>
+  <a class="brand" href="#petal">HINTERAIR</a>
+  <nav aria-label="Perfumes"><a href="#petal">Petal</a><a href="#moss">Moss</a><a href="#salt">Salt</a><a href="#ember">Ember</a></nav>
+  <button type="button" id="snd" aria-pressed="false"><i aria-hidden="true"><b></b><b></b><b></b></i><span>Sound</span></button>
+  <button type="button" id="menu" aria-haspopup="dialog">Menu</button>
+</header>
+<div id="world">
+<canvas id="stage" aria-hidden="true"></canvas>
+<main>
+  <section class="journey" id="petal" data-world="petal" style="--len:8.4" aria-label="PETAL DAWN">
+    <div class="pin">
+      <article class="beat hero" data-a="-1" data-b=".115"><h1>PETAL DAWN</h1><span class="ko" lang="ko">꽃잎의 새벽</span><p class="lead">First light reaches the clouds.<br>The petals are already awake.</p><p class="hint">Scroll down</p></article>
+      <article class="beat" data-a=".165" data-b=".325"><h2><small>Top Note</small>Sliced Bergamot,<br>Cold Dew</h2><p>Thin rounds of citrus, still wet.<br>For ten minutes the air turns clear.</p></article>
+      <article class="beat right" data-a=".385" data-b=".575"><h2><small>Middle Note</small>Peony Silk,<br>Rose Petals</h2><p>Layer on layer, turning in the wind.<br>Reach in and the scent parts.</p></article>
+      <article class="beat high" data-a=".83" data-b=".955"><h2><small>Base Note</small>Wet Grass,<br>White Musk</h2><p>It settles on the lawn and stays all day.</p><p class="hint">Brush the grass to make it bloom</p></article>
+    </div>
+  </section>
+  <section class="journey dark" id="moss" data-world="moss" style="--len:7.6" aria-label="MOSS NOON">
+    <div class="pin">
+      <article class="beat hero" data-a=".03" data-b=".13"><h2 class="name">MOSS NOON</h2><span class="ko" lang="ko">이끼의 정오</span><p class="lead">The rain has just stopped.<br>Every leaf tip is waiting for noon.</p></article>
+      <article class="beat" data-a=".18" data-b=".34"><h2><small>Top Note</small>Snapped Fig Leaf,<br>Rainwater</h2><p>Green, milky and cool, fresh off the branch.</p><p class="hint">Touch a leaf to shake off the drops</p></article>
+      <article class="beat right" data-a=".41" data-b=".62"><h2><small>Middle Note</small>Young Fern,<br>Wild Gardenia</h2><p>The drops rise back into the sky.<br>White flowers wait to open.</p></article>
+      <article class="beat up" data-a=".76" data-b="9"><h2><small>Base Note</small>Sunlit Moss,<br>Cedar Bark</h2><p>The damp has lifted.<br>What remains is warm, dry wood.</p></article>
+    </div>
+  </section>
+  <section class="journey dark sea" id="salt" data-world="salt" style="--len:9" aria-label="SALT DUSK">
+    <div class="pin">
+      <article class="beat hero" data-a=".03" data-b=".13"><h2 class="name">SALT DUSK</h2><span class="ko" lang="ko">소금의 해 질 녘</span><p class="lead">Low sun, seen from below.<br>One last dive before dark.</p></article>
+      <article class="beat" data-a=".18" data-b=".32"><h2><small>Top Note</small>Sea Salt,<br>Cold Minerals</h2><p>Sharp, clean and cold, like breaking the surface.</p><p class="hint">Stir the water to raise bubbles</p></article>
+      <article class="beat right" data-a=".40" data-b=".53"><h2><small>Middle Note</small>Green Kelp,<br>Red Algae</h2><p>Down to where the light still reaches.<br>Kelp sways between the rocks.</p></article>
+      <article class="beat right up" data-a=".84" data-b="9"><h2><small>Base Note</small>Driftwood,<br>Ambergris</h2><p>A wave leaves it on the sand.<br>Dry wood, salt and the last of the heat.</p><p class="hint">Draw in the sand and let the tide erase it</p></article>
+    </div>
+  </section>
+  <section class="journey dark fire" id="ember" data-world="ember" style="--len:8.2" aria-label="EMBER NIGHT">
+    <div class="pin">
+      <article class="beat hero" data-a=".03" data-b=".13"><h2 class="name">EMBER NIGHT</h2><span class="ko" lang="ko">불씨의 밤</span><p class="lead">The fire has burned down.<br>One piece of amber is still smoking.</p></article>
+      <article class="beat right" data-a=".20" data-b=".315"><h2><small>Top Note</small>Crushed Juniper,<br>Pink Pepper</h2><p>Dry berries crack beside the coals.<br>The first smoke is bright and peppery.</p><p class="hint">Move through the smoke to part it</p></article>
+      <article class="beat" data-a=".425" data-b=".545"><h2><small>Middle Note</small>Molten Amber,<br>Incense</h2><p>Resin melts and runs slowly.<br>Incense drifts through the gaps.</p></article>
+      <article class="beat right up" data-a=".80" data-b="9"><h2><small>Base Note</small>Charred Sandalwood,<br>Dry Tobacco</h2><p>Old timber, steeped in ash.<br>It keeps its warmth until morning.</p></article>
+    </div>
+  </section>
+</main>
+</div>
+<footer>
+  <div class="say">
+    <h2>Thank you for staying until the fire went out.</h2>
+    <p class="mail"><a href="mailto:jhjtgd12@gmail.com">jhjtgd12@gmail.com</a><button type="button" data-copy="jhjtgd12@gmail.com" aria-live="polite">Copy address</button></p>
+  </div>
+  <dl class="credits">
+    <div><dt>Created by</dt><dd>Jaehoon</dd></div>
+    <div><dt>Project</dt><dd>Concept brand and website, 2026</dd></div>
+    <div><dt>Work</dt><dd>Naming, bottle design, 3D, motion, code</dd></div>
+    <div><dt>Built with</dt><dd>Three.js, WebGL 2, Claude Code</dd></div>
+    <div><dt>Typefaces</dt><dd>Marcellus, Instrument Sans</dd></div>
+  </dl>
+  <div class="end"><b>HINTERAIR</b><p>A fictional brand made for a portfolio. These perfumes are not for sale.</p><p class="go"><a href="work.html">How it was made</a><a href="store.html">Visit the store</a><button type="button" data-top>Back to top</button></p></div>
+</footer>
+<script src="three.min.js"></script><script src="core.js"></script><script src="nature.js"></script><script src="petal.js"></script><script src="moss.js"></script><script src="foam.js"></script><script src="deep.js"></script>
+<script src="surf.js"></script><script src="salt.js"></script><script src="hearth.js"></script><script src="ember.js"></script><script src="menu.js"></script><script src="sound.js"></script><script>start()</script>
+</body>
+</html>
